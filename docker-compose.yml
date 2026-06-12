@@ -1,0 +1,22 @@
+version: "3"
+
+services:
+  ray-head:
+    image: rayproject/ray:latest
+    command: ray start --head --port=6379
+    ports:
+      - "6379:6379"
+
+  worker1:
+    image: rayproject/ray:latest
+    command: ray start --address=ray-head:6379
+
+  worker2:
+    image: rayproject/ray:latest
+    command: ray start --address=ray-head:6379
+
+  app:
+    build: .
+    depends_on:
+      - ray-head
+    command: python src/main.py

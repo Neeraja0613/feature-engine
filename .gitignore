@@ -1,0 +1,60 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environment
+
+venv/
+env/
+.venv/
+
+# Environment variables
+
+.env
+.env.*
+
+# Data files (large / generated)
+
+data/raw/
+output/
+
+# Parquet files
+
+*.parquet
+
+# Logs
+
+*.log
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+
+.vscode/
+.idea/
+
+# Pytest cache
+
+.pytest_cache/
+
+# Docker
+
+*.tar
+docker-compose.override.yml
+
+# Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# Build files
+
+build/
+dist/
+*.egg-info/

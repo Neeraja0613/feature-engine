@@ -1,0 +1,30 @@
+features:
+  - name: driver_7d_avg_fare
+    entity: driver_id
+    column: fare_usd
+    agg: mean
+    window_days: 7
+
+  - name: driver_30d_trip_count
+    entity: driver_id
+    column: trip_id
+    agg: count
+    window_days: 30
+
+  - name: rider_1d_total_distance
+    entity: rider_id
+    column: distance_km
+    agg: sum
+    window_days: 1
+
+  - name: driver_1d_max_fare
+    entity: driver_id
+    column: fare_usd
+    agg: max
+    window_days: 1
+
+  - name: rider_7d_trip_count
+    entity: rider_id
+    column: trip_id
+    agg: count
+    window_days: 7
